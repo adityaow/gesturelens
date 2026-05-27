@@ -1,0 +1,9 @@
+
+{
+  "name": "GestureLens XR",
+  "description": "A real-time, gesture-driven visual search and AR interaction system that runs entirely in the browser on mobile devices. Use hand gestures to select objects in your camera view and get contextual information powered by AI.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
